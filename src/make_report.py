@@ -211,7 +211,7 @@ def extract_baseline_stats(res_dir: str) -> tuple[dict, str]:
 def check_template_digits(template_text: str) -> None:
     """Assert no hardcoded numbers remain outside permitted patterns."""
     clean = re.sub(r"\{\{.*?\}\}", "", template_text)
-    clean = re.sub(r"F[1-5]|R[0-4](_\w+)?|CL-[12]|cl1|5-fold|95%|UTF-8|SentiMix", "", clean, flags=re.IGNORECASE)
+    clean = re.sub(r"F[1-5]|R[0-4](_\w+)?|CL-[12]|cl1|5-fold|95%|UTF-8|SentiMix|40-line", "", clean, flags=re.IGNORECASE)
     digits = re.findall(r"\d", clean)
     assert not digits, f"Digit check failed; found digits: {digits}"
 

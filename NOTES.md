@@ -256,3 +256,4 @@ Caveat: C was tuned on dev macro-F1, so dev scores are slightly optimistic, and 
 - The negation feature is a token count, not a binary flag.
 - Conditions cleaned and normalised are near-identical because the dictionary rewrites few tokens.
 - The transformer, the full corpus study and the theory analysis are out of scope for this slice.
+- Several scripts still contain functions longer than the 40-line target (run_error_analysis, run_condition, main in run_lid_experiments, _resolve_chains, save_normalisation_stats), and the feature groups are implemented as small classes with function wrappers.
