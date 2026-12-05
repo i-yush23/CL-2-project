@@ -1,0 +1,181 @@
+class,block,feature,coef
+negative,F1_word,bc,1.8353855937380397
+negative,F1_word,shame,1.1389398489137543
+negative,F1_word,fuck,1.1204067784767293
+negative,F1_word,sale,1.0347916965134547
+negative,F1_word,teri,1.0295541583721322
+negative,F1_word,chor,0.9735091723456145
+negative,F1_word,saale,0.8938941412458163
+negative,F1_word,sala,0.8660101565334016
+negative,F1_word,chutiya,0.8393140663864939
+negative,F1_word,chutiye,0.7638669073783598
+negative,F1_word,abe,0.7540452019323154
+negative,F1_word,shame on,0.7291248500571391
+negative,F1_word,kutte,0.6827908919144517
+negative,F1_word,aukat,0.678760662484808
+negative,F1_word,baap,0.6505167319464508
+negative,F1_word,tu,0.6367144752231659
+negative,F1_word,randi,0.6189639189406442
+negative,F1_word,fake,0.6157320048072277
+negative,F1_word,k,0.6070970836834222
+negative,F1_word,harami,0.5926047333272737
+negative,F2_char, ch,1.0988894260273194
+negative,F2_char,chu,1.0850784548997237
+negative,F2_char,ga,1.071570835687517
+negative,F2_char,cho,1.0557397972361255
+negative,F2_char, bc ,1.048349875238397
+negative,F2_char, chu,1.0315641054431308
+negative,F2_char,bc ,1.0271106510888326
+negative,F2_char,chut,1.001442137433596
+negative,F2_char,huti,0.9980414115639823
+negative,F2_char,ale ,0.9943707392775633
+negative,F2_char,ale,0.9806479174112442
+negative,F2_char, chut,0.9768943568172971
+negative,F2_char,fuc,0.9652562187821316
+negative,F2_char,kut,0.960897755414826
+negative,F2_char,fuck,0.9605714196894234
+negative,F2_char, kut,0.9445808673643344
+negative,F2_char, bc,0.9425355764408408
+negative,F2_char,utiy,0.941154779917509
+negative,F2_char, fuck,0.9376570111114686
+negative,F2_char,tiy,0.9376529383556028
+negative,F3_langword,Eng_bc,1.8887010488108085
+negative,F3_langword,Hin_bc,1.7710137978812288
+negative,F3_langword,Eng_fuck,1.6944354112755757
+negative,F3_langword,Hin_teri,1.583907020722897
+negative,F3_langword,Hin_chutiye,1.2917608316284408
+negative,F3_langword,Hin_saale,1.2794650848555131
+negative,F3_langword,Hin_chor,1.2637715210831353
+negative,F3_langword,Hin_sala,1.192924499740347
+negative,F3_langword,Hin_mat,1.1529448682034513
+negative,F3_langword,Hin_aukat,1.1452701266582495
+negative,F3_langword,Hin_baap,1.1216324179876003
+negative,F3_langword,Hin_shame,1.1023684621034662
+negative,F3_langword,Hin_sale,1.09440307357401
+negative,F3_langword,Hin_chutiya,1.0684299220144424
+negative,F3_langword,Hin_kutte,1.055102380632609
+negative,F3_langword,Eng_shame,1.0515101732668708
+negative,F3_langword,Hin_tu,1.0465849382595278
+negative,F3_langword,Eng_fake,1.0039467770204895
+negative,F3_langword,Eng_worst,0.9431673527617787
+negative,F3_langword,Hin_harami,0.940063122783801
+neutral,F1_word,_,0.8591917262750388
+neutral,F1_word,|,0.621897140744049
+neutral,F1_word,k sath,0.5562282356658004
+neutral,F1_word,tou,0.5508694200754033
+neutral,F1_word,this is,0.5483088323798034
+neutral,F1_word,?,0.5309406342671116
+neutral,F1_word,@,0.5113504133596708
+neutral,F1_word,1,0.48810799054253917
+neutral,F1_word,debate,0.48090500979893797
+neutral,F1_word,we have,0.4693602748354263
+neutral,F1_word,#,0.44595476704243575
+neutral,F1_word,tweet,0.44239420587901
+neutral,F1_word,3,0.4419268356153211
+neutral,F1_word,diya hai,0.4405862542373393
+neutral,F1_word,me to,0.43401571794017846
+neutral,F1_word,. .,0.4326014917902221
+neutral,F1_word,“,0.43116689497736704
+neutral,F1_word,',0.41690658919243595
+neutral,F1_word,ji ne,0.4137098567761046
+neutral,F1_word,se .,0.40960501198259774
+neutral,F2_char,nu,0.536617472796205
+neutral,F2_char, me,0.5278304074727629
+neutral,F2_char,nd ,0.5179703218273062
+neutral,F2_char,ei,0.5159950162534269
+neutral,F2_char, _,0.5084708725691418
+neutral,F2_char, _ ,0.5060328900935753
+neutral,F2_char, 1,0.4965805207929471
+neutral,F2_char,_ ,0.48944693905913444
+neutral,F2_char,itt,0.48889518724377873
+neutral,F2_char,ow ,0.46645091922654763
+neutral,F2_char,w ,0.45567898968061005
+neutral,F2_char, q,0.4534750961148601
+neutral,F2_char, nu,0.44985799583778535
+neutral,F2_char,? ,0.4479509760354662
+neutral,F2_char,xo,0.4406769277699046
+neutral,F2_char, ?,0.4386585982916832
+neutral,F2_char,cl,0.427372716171174
+neutral,F2_char,8 ,0.42382457403464696
+neutral,F2_char,here ,0.40412156106191854
+neutral,F2_char, tou,0.39894686332603
+neutral,F3_langword,Hin_tou,0.9006903851865221
+neutral,F3_langword,Hin_me,0.7905129980856045
+neutral,F3_langword,Eng_ne,0.7820663466584629
+neutral,F3_langword,Eng_debate,0.7637894540520324
+neutral,F3_langword,Hin_agar,0.6869009220917478
+neutral,F3_langword,Hin_rahulgandhi,0.6472473341592627
+neutral,F3_langword,Hin_khilaf,0.6086316886136597
+neutral,F3_langword,Eng_lot,0.6075090143342129
+neutral,F3_langword,Eng_why,0.5948700781045949
+neutral,F3_langword,Hin_hone,0.5946046218141814
+neutral,F3_langword,Eng_tv,0.5806650889075873
+neutral,F3_langword,Eng_said,0.5799444108341676
+neutral,F3_langword,Hin_tarekfatah,0.575367640160188
+neutral,F3_langword,Eng_aur,0.5634952298002533
+neutral,F3_langword,Eng_send,0.5575714246271171
+neutral,F3_langword,Eng_but,0.555771330759906
+neutral,F3_langword,Hin_wo,0.5544312581647717
+neutral,F3_langword,Hin_dosto,0.5519270215484727
+neutral,F3_langword,Hin_twitter,0.5488238242644932
+neutral,F3_langword,Eng_tco,0.5483103084823115
+positive,F1_word,love,1.0014038665667044
+positive,F1_word,good,0.9562065414834545
+positive,F1_word,best,0.8382096477326143
+positive,F1_word,#,0.8094700292773414
+positive,F1_word,great,0.7462778202108187
+positive,F1_word,the best,0.7379505201424281
+positive,F1_word,i love,0.7335457984939981
+positive,F1_word,nice,0.7256479820756592
+positive,F1_word,thank,0.7228257003923078
+positive,F1_word,proud,0.7120302779230505
+positive,F1_word,dil,0.6967992684757797
+positive,F1_word,happy,0.6927341399497495
+positive,F1_word,!,0.6764631980310986
+positive,F1_word,thanks,0.6758198650107805
+positive,F1_word,congratulations,0.6633016976931507
+positive,F1_word,badhai,0.6357397382593585
+positive,F1_word,love you,0.6252100582363732
+positive,F1_word,and,0.6238986488659282
+positive,F1_word,t co,0.5961288958630447
+positive,F1_word,allah,0.5893166021794571
+positive,F2_char,im,0.7478738483114529
+positive,F2_char,ov,0.7080858301282804
+positive,F2_char, lov,0.6800123072804433
+positive,F2_char,thank,0.6688578527626405
+positive,F2_char,love,0.6668078561554973
+positive,F2_char, love,0.6661555909525874
+positive,F2_char,lov,0.6536777916958763
+positive,F2_char,hank,0.6478471286680435
+positive,F2_char,py,0.627703965512719
+positive,F2_char,.....,0.6039559977055996
+positive,F2_char,aa,0.6028333418513092
+positive,F2_char,ea,0.5959698900062846
+positive,F2_char,pk,0.5916986384932011
+positive,F2_char,ove,0.590074342109449
+positive,F2_char,allah,0.5878206763769753
+positive,F2_char,than,0.582637879258534
+positive,F2_char,khush,0.5801071189060223
+positive,F2_char,!!,0.5789696695606279
+positive,F2_char, khus,0.5788517490262387
+positive,F2_char,khus,0.5787178739446892
+positive,F3_langword,Hin_love,1.422370868912823
+positive,F3_langword,Hin_badhai,1.1708134641469776
+positive,F3_langword,Eng_great,1.154327327536451
+positive,F3_langword,Eng_proud,1.1395540065740948
+positive,F3_langword,Hin_dil,1.102969304629786
+positive,F3_langword,Hin_allah,1.0727534489873454
+positive,F3_langword,Eng_congratulations,1.0346228796097519
+positive,F3_langword,Eng_best,1.0247707415269456
+positive,F3_langword,Hin_good,1.0165017824531122
+positive,F3_langword,Eng_beautiful,0.9385734716190614
+positive,F3_langword,Eng_nice,0.9309997628733705
+positive,F3_langword,Hin_hardik,0.9074250853234457
+positive,F3_langword,Hin_aap,0.9003830328059115
+positive,F3_langword,Hin_mubarak,0.8882650143985706
+positive,F3_langword,Hin_bahut,0.875953034518358
+positive,F3_langword,Eng_awesome,0.8747637280560211
+positive,F3_langword,Eng_thank,0.8687126944117017
+positive,F3_langword,Eng_good,0.8655158614846807
+positive,F3_langword,Hin_khushi,0.8595969924029632
+positive,F3_langword,Eng_happy,0.8222245771811304

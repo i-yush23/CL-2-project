@@ -1,0 +1,5 @@
+comparison,helped,hurt,net,mcnemar_exact_p
+NB: cleaned -> normalised,56,79,-23,0.0578938915667778
+NB: raw -> normalised,63,96,-33,0.01092456069174485
+CRF: cleaned -> normalised,355,338,17,0.5433576080379071
+CRF: raw -> normalised,463,536,-73,0.02268035077438989
