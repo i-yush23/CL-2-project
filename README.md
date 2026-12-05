@@ -7,6 +7,5 @@
   - python src/run_lid_experiments.py
   - python src/run_lid_error_analysis.py
   - python src/run_baseline.py
-  - python src/make_report.py
   - python tests/check_normalise.py
 - Smoke test runs with --smoke write only to results_smoke/.
