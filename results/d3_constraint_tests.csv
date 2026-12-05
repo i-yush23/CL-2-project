@@ -1,0 +1,5 @@
+split,test,n_tweets,mean,ci_lo,ci_hi,p,verdict
+train,C1_MLF_function_vs_other_matrix_share,12327,0.16983141368493307,0.16548561775347126,0.17496780547598154,0.0,CI excludes 0
+train,C2_observed_minus_permutation_switches,13999,-4.568243445960426,-4.607217979855704,-4.531508134509608,0.0,CI excludes 0
+dev,C1_MLF_function_vs_other_matrix_share,2668,0.17372367516259926,0.16413461614806305,0.18323998881229345,1.4455634701672606e-188,CI excludes 0
+dev,C2_observed_minus_permutation_switches,3000,-4.599546666666667,-4.675860208333334,-4.5163050416666675,0.0,CI excludes 0
